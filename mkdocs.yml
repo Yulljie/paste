@@ -1,0 +1,70 @@
+site_name: Paste
+site_description: pastemd
+site_url: https://yulljie.github.io/paste/
+theme:
+  name: materialx
+  palette:
+    - media: "(prefers-color-scheme)"
+      primary: grey
+      accent: deep orange
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      primary: grey
+      accent: deep orange
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      primary: grey
+      accent: deep orange
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+  language: zh
+  features:
+    - search.suggest
+    - search.highlight
+    - navigation.tabs
+    - navigation.top
+    - navigation.indexes
+plugins:
+  - search:
+      separator: '[\s\u200b\-]'
+      lang:
+        - zh
+        - en
+        - ja
+markdown_extensions:
+  - footnotes
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - toc:
+      permalink: true
+
+# extra:
+#   alternate:
+#     - name: 中文
+#       link: /zh/
+#       lang: zh
+#     - name: English
+#       link: /en/
+#       lang: en
